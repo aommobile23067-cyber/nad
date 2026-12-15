@@ -1,35 +1,24 @@
---2.1
-START
-INPUT N
-SET total = N * 300
-OUTPUT total
-END
---2.2
-START
-INPUT N
-SET total = 0
-SET i = 1
 
+START
+INPUT N
+SET ยอดรวม = 0
+SET i = 1
 WHILE i <= N DO
-    INPUT price
-    SET total = total + price
+
+INPUT จํานวนเงิน
+    SET ยอดรวม = ยอดรวม + จํานวนเงิน
     SET i = i + 1
 END WHILE
 
-OUTPUT total
-END
---3
-START
-INPUT price
-INPUT quantity
-SET total = price * quantity
-
-IF quantity > 5 THEN
-    SET discount = total * 0.10
-    SET net = total discount -
+IF ยอดรวม >= 1000 THEN
+    ET ส่วนลด = ยอดรวม * 0.05
 ELSE
-    SET nrt = total
+    SET ส่วนลด = 0
 END IF
 
-OUTPUT net
+SET ยอดสุทธิ = ยอดรวม ส่วนลด
+
+OUTPUT ยอดรวม
+OUTPUT ส่วนลด
+OUTPUT ยอดสุทธิ
 END
